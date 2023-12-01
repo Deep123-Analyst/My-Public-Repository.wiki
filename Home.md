@@ -12,4 +12,6 @@ Also, here is a table.
 
 #### Heading 4
 
+[deepjyotidas94@gmail.com](mailto:deepjyotidas94@gmail.com)
+
 Welcome to the My-Public-Repository wiki!
