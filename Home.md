@@ -1,6 +1,6 @@
 # Table of contents
-1. [Heading 2](#Heading-2)
-2. [Heading 3](#Heading-3)
+1. [Heading 2](Heading-2)
+2. [Heading 3](Heading-3)
 
 # Heading 1
 
