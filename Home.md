@@ -1,6 +1,6 @@
 # Table of contents
-1. [Heading 2](##Heading-2)
-2. [Heading 3](###Heading-3)
+1. [Testing Heading](#testing-heading)
+2. [Heading 3](#heading-3)
 
 # Heading 1
 
@@ -12,9 +12,15 @@ Also, here is a table.
 | col1 text | col2 text | col3 text |
 | Testing | Testing | Testing |
 ------
-## Heading 2
+## Testing Heading
+Preparing this heading to create a link
+
+![Albert](https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Funny_Whatsapp_dp_image-1414.jpg)
 
 ### Heading 3
+![Hero](https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/hero.jpg)
+
+Work, this time this needs to work
 
 #### Heading 4
 ![Funny](https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Funny_Whatsapp_dp_image-1412.jpg)
