@@ -30,8 +30,9 @@ Work, this time this needs to work
 [deepjyotidas94@gmail.com](mailto:deepjyotidas94@gmail.com)
 
 <div align="centre">
-<a href="https://www.youtube.com/watch?v=uXEUW792etk"><img src=
+<a href="https://www.youtube.com/watch?v=uXEUW792etk"><img src="https://img.youtube.com/vi/uXEUW792etk/sddefault.jpg"></a>
+</div>
 
-[Matrix Interrogation](https://www.youtube.com/watch?v=uXEUW792etk)
+
 
 Welcome to the My-Public-Repository wiki!
