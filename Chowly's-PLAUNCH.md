@@ -20,7 +20,7 @@ Here you will learn about PLAUNCH.
 
 In this section, you will learn about the Partner Page.
 
-*The Partner Page stores the settings and key information related to the POS System.
-*Here you will find various fields and opt
+* The Partner Page stores the settings and key information related to the POS System.
+* Here you will find various fields filled and features enabled, based on the POS system, and products subscribed by the restaurant.
 
-
+Click this [link](#Contents) to go to the top of the page.
