@@ -4,7 +4,7 @@
 ## Contents
 1. PLAUNCH
 * [What is PLAUNCH](#What-is-PLAUNCH)   
-* How to use PLAUNCH
+* What are Partner Pages
 
 ***
 
@@ -12,7 +12,14 @@
 
 Here you will learn about PLAUNCH.
 
-* It is a configuration tool, serving as an ADMIN system. 
-* PLAUNCH assists in the operation of our core product, the Chowly Integration. 
+* It is a configuration tool, serving as an ADMIN system, as it assists in the operation of our core product, the Chowly Integration. 
 * It helps in facilitating connection between a restaurant’s POS system and all Third-Party Online Ordering platforms. 
-* Being the driving force behind establishing this connection, it enables adding, removing, and updating the settings for any Restaurant location.
+* Being the driving force behind establishing this connection, PLAUNCH enables adding, removing, and updating the settings, for any Restaurant location.
+
+### What are Partner Pages?
+
+In this section, you will learn about the Partner Page.
+
+The Partner Page stores the settings and key information related to the POS System.
+
+
