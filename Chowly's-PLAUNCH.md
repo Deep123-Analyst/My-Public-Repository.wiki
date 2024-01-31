@@ -3,12 +3,12 @@
 
 ## Contents
 1. PLAUNCH
-* [What is PLAUNCH](#What-is-PLAUNCH)   
-* What are Partner Pages
+* [What is PLAUNCH](#What-is-PLAUNCH?)   
+* [What are Partner Pages](#What-are-Partner-Pages?)
 
 ***
 
-### What is PLAUNCH
+### What is PLAUNCH?
 
 Here you will learn about PLAUNCH.
 
