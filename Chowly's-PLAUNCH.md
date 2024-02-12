@@ -28,3 +28,6 @@ Click this [link](#Contents) to go to the top of the page.
 
 ### Creating a new Partner Page
 
+<img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Partner%20Page%20Creation.gif" alt="image" width="800" height="500">
+
+
