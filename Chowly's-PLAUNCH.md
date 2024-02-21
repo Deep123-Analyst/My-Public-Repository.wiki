@@ -13,8 +13,8 @@
 
 Here you will learn about PLAUNCH.
 
-* It is a configuration tool, serving as an ADMIN system, as it assists in the operation of our core product, the Chowly Integration. 
-* It helps in facilitating connection between a restaurant’s POS system and all Third-Party Online Ordering platforms. 
+* It is a configuration tool, serving as an ADMIN system assisting in operating our core product, the "Chowly Integration". 
+* It helps facilitate connection between a restaurant’s POS system and all Third-Party Online Ordering platforms. 
 * Being the driving force behind establishing this connection, PLAUNCH enables adding, removing, and updating the settings, for any Restaurant location.
 
 ### What are Partner Pages?
