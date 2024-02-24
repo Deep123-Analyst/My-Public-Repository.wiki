@@ -6,6 +6,7 @@
 * [What is PLAUNCH](#What-is-PLAUNCH?)   
 * [What are Partner Pages](#What-are-Partner-Pages?)
 * [Creating a new Partner Page](#Creating-a-new-Partner-Page)
+* [Finding an existing Partner Page](#Finding-an-existing-Partner-Page)
 
 ***
 
@@ -29,5 +30,8 @@ Click this [link](#Contents) to go to the top of the page.
 ### Creating a new Partner Page
 
 <img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Partner%20Page%20Creation.gif" alt="image" width="800" height="500">
+
+* Go to PLAUNCH (https://plaunch.me/
+* Here you will find various fields filled and features enabled, based on the POS system, and products subscribed by the restaurant.
 
 
