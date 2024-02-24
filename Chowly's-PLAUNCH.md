@@ -28,8 +28,7 @@ In this section, you will learn about the Partner Page.
 Click this [link](#Contents) to go to the top of the page.
 
 ### Creating a new Partner Page
-
-<img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Partner%20Page%20Creation.gif" alt="image" width="800" height="500">
+<img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Partner%20Page%20Creation.gif" alt="image" width="800" height="500"><br>
 
 * Access PLAUNCH ([plaunch.me](https://plaunch.me/)) and use your Salesforce credentials to login.
 * On the main PLAUNCH window, click on the plus (+) sign, next to the word "Partners".
