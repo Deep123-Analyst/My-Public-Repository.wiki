@@ -31,7 +31,8 @@ Click this [link](#Contents) to go to the top of the page.
 
 <img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Partner%20Page%20Creation.gif" alt="image" width="800" height="500">
 
-* Go to PLAUNCH (https://plaunch.me/
-* Here you will find various fields filled and features enabled, based on the POS system, and products subscribed by the restaurant.
+* Access PLAUNCH ([plaunch.me](https://plaunch.me/)) and use your Salesforce credentials to login.
+* On the main PLAUNCH window, click on the plus (+) sign, next to the word "Partners".
+* In the "New Partner" pop-up window, enter the restaurant name and street address, and use the format: Restaurant Name - street name and city, without space.
 
 
