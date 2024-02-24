@@ -30,7 +30,7 @@ Click this [link](#Contents) to go to the top of the page.
 ### Creating a new Partner Page
 <img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Partner%20Page%20Creation.gif" alt="image" width="800" height="500"><br>
 
-* Access PLAUNCH ([plaunch.me](https://plaunch.me/)) and use your Salesforce credentials to login.
+* Access PLAUNCH ([plaunch.me](https://plaunch.me/)) and use Salesforce credentials to login.
 * Click on the plus (+) sign, next to the word "Partners".
 * In the "New Partner" pop-up window, enter the restaurant name and address, and use the format: Restaurant Name - street name and city, without space.
 * Click "OK" once done.
