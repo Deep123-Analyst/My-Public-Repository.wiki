@@ -35,4 +35,8 @@ Click this [link](#Contents) to go to the top of the page.
 * In the "New Partner" pop-up window, enter the restaurant name and address, and use the format: Restaurant Name - street name and city, without space.
 * Click "OK" once done.
 
+Click this [link](#Contents) to go to the top of the page.
+
+### Finding an existing Partner Page
+<img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Existing%20Partner%20PLAUNCH.png" alt="image" width="800" height="500"><br>
 
