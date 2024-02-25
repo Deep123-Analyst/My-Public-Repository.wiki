@@ -2,7 +2,7 @@
 
 
 ## Contents
-1. PLAUNCH
+1. PLAUNCH Partner page Basics
 * [What is PLAUNCH](#What-is-PLAUNCH?)   
 * [What are Partner Pages](#What-are-Partner-Pages?)
 * [Creating a new Partner Page](#Creating-a-new-Partner-Page)
