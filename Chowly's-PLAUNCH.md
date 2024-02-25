@@ -39,5 +39,11 @@ Click this [link](#Contents) to go to the top of the page.
 
 ### Finding an existing Partner Page
 
-<img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Existing%20Partner%20PLAUNCH.png" alt="PLAUNCH EXISTING PARTNER SEARCH" width="600" height="300">
-<img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Existing%20Partner%20on%20code.png" alt="PLAUNCH EXISTING PARTNER SEARCH" width="600" height="300">
+**Option A**<br>
+<img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Existing%20Partner%20PLAUNCH.png" alt="PLAUNCH EXISTING PARTNER SEARCH" width="600" height="300"><br>
+* In PLAUNCH, click on the "Change Location" search box, on the top left-side corner, and enter the restaurant name.
+* The search algorithm will display a list of names, check the list, and click on the appropriate name.<br><br>
+
+**Option B**<br>
+<img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Existing%20Partner%20on%20code.png" alt="PLAUNCH EXISTING PARTNER SEARCH" width="600" height="300"><br>
+
