@@ -46,4 +46,4 @@ Click this [link](#Contents) to go to the top of the page.
 
 **Option B**<br>
 <img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Existing%20Partner%20on%20code.png" alt="PLAUNCH EXISTING PARTNER SEARCH" width="600" height="300"><br>
-
+* If you have the "Partner" ID of the restaurant (4 to 5 digit number), copy-paste/type the PLAUNCH page URL in this format: https://plaunch.me/partner/34000
