@@ -3,8 +3,8 @@
 
 ## Contents
 1. PLAUNCH Partner page Basics
-* [What is PLAUNCH?](#What-is-PLAUNCH?)   
-* [What are Partner Pages?](#What-are-Partner-Pages?)
+* [What is PLAUNCH?](#What-is-PLAUNCH)   
+* [What are Partner Page?](#What-are-Partner-Pages)
 * [Creating a new Partner Page](#Creating-a-new-Partner-Page)
 * [Finding an existing Partner Page](#Finding-an-existing-Partner-Page)
 2. PARTNER page settings and features
