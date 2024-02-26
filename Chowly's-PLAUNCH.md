@@ -3,8 +3,8 @@
 
 ## Contents
 1. PLAUNCH Partner page Basics
-* [What is PLAUNCH](#What-is-PLAUNCH?)   
-* [What are Partner Pages](#What-are-Partner-Pages?)
+* [What is PLAUNCH?](#What-is-PLAUNCH?)   
+* [What are Partner Pages?](#What-are-Partner-Pages?)
 * [Creating a new Partner Page](#Creating-a-new-Partner-Page)
 * [Finding an existing Partner Page](#Finding-an-existing-Partner-Page)
 2. PARTNER page settings and features
@@ -42,10 +42,10 @@ Click this [link](#Contents) to go to the top of the page.
 ### Creating a new Partner Page
 <img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Partner%20Page%20Creation.gif" alt="image" width="800" height="500"><br>
 
-* Access PLAUNCH ([plaunch.me](https://plaunch.me/)) and use Salesforce credentials to login.
-* Click on the plus (+) sign, next to the word "Partners".
-* In the "New Partner" pop-up window, enter the restaurant name and address, and use the format: Restaurant Name - street name and city, without space.
-* Click "OK" once done.
+1. Access PLAUNCH ([plaunch.me](https://plaunch.me/)) and use Salesforce credentials to login.
+2. Click on the plus (+) sign, next to the word "Partners".
+3. In the "New Partner" pop-up window, enter the restaurant name and address, and use the format: Restaurant Name - street name and city, without space.
+4. Click "OK" once done.
 
 Click this [link](#Contents) to go to the top of the page.
 
@@ -53,8 +53,8 @@ Click this [link](#Contents) to go to the top of the page.
 
 **Option A**<br>
 <img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Existing%20Partner%20PLAUNCH.png" alt="PLAUNCH EXISTING PARTNER SEARCH" width="600" height="300"><br>
-* In PLAUNCH, click on the "Change Location" search box, on the top left-side corner, and enter the restaurant name.
-* The search algorithm will display a list of names, check the list, and click on the appropriate name.<br><br>
+1. In PLAUNCH, click on the "Change Location" search box, on the top left-side corner, and enter the restaurant name.
+2. The search algorithm will display a list of names, check the list, and click on the appropriate name.<br><br>
 
 **Option B**<br>
 <img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Existing%20Partner%20on%20code.png" alt="PLAUNCH EXISTING PARTNER SEARCH" width="600" height="300"><br>
@@ -62,4 +62,5 @@ Click this [link](#Contents) to go to the top of the page.
 Click this [link](#Contents) to go to the top of the page.
 ***
 ## PARTNER page settings and features
+This section offers an in-depth exploration of the settings and functionalities within the Partner Page, covering a comprehensive range of areas for discussion and exploration.
 ### Utilities and Statuses
