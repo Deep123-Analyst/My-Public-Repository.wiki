@@ -64,8 +64,9 @@ Click this [link](#Contents) to go to the top of the page.
 ## PARTNER page settings and features
 This section offers an in-depth exploration of the settings and functionalities within the Partner Page, covering a comprehensive range of areas within a Partner Page.
 ### Utilities and Statuses
-* The "Utilities" section shows you which features are enabled for the restaurant. These features are displayed in the form of buttons.
-<img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Utilities%20PLAUNCH.png" alt="PLAUNCH EXISTING PARTNER SEARCH" width="800" height="300"><br>
+* The "Utilities" section shows you which features are enabled for the restaurant, consequently, the results are displayed in the form of buttons.<br>
+<img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Utilities%20PLAUNCH.png" alt="UTILITIES SECTION" width="800" height="300"><br>
 
-* The "Status" section displays the Onboarding/Enabled/Disabled mode of the restaurant.
+* The "Status" section displays the Onboarding/Enabled/Disabled mode of the restaurant.<br>
+<img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Status%20PLAUNCH.png" alt="STATUS SECTION" width="800" height="300"><br>
  
