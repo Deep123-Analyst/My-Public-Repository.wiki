@@ -1,6 +1,7 @@
 # End-User For PLAUNCH Application
 
-
+<img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/PLAUNCH%20LOGO.png" alt="PLAUNCH LOGO" width="900" height="500"><br>
+# User Manual Version 1.0
 ## Contents
 1. PLAUNCH Partner page Basics
 * [What is PLAUNCH?](#What-is-PLAUNCH)   
