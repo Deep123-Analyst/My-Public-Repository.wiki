@@ -1,4 +1,4 @@
-# End-User For PLAUNCH Application:
+# End-User For PLAUNCH Application
 
 
 ## Contents
@@ -7,6 +7,16 @@
 * [What are Partner Pages](#What-are-Partner-Pages?)
 * [Creating a new Partner Page](#Creating-a-new-Partner-Page)
 * [Finding an existing Partner Page](#Finding-an-existing-Partner-Page)
+1. PARTNER page settings and features
+* [Utilities and Statuses](#Utilities-and-Statuses)   
+* [Partner Settings](#Partner-Settings)
+* [POS Settings](#POS-Settings)
+* [Prep Times & Address](#Prep-Times-&-Address)
+* [Delivery Area](#Delivery-Area)
+* [Delivery and Dispatch Service Settings](#Delivery-and-Dispatch-Service-Settings)
+* [Payment Provider Settings](#Payment-Provider-Settings)
+* [Order Platforms](#Order-Platforms)
+* [Clone Partner, Recent Delivery, Managers](#Clone-Partner,-Recent-Delivery,-Managers)
 
 ***
 
@@ -46,4 +56,5 @@ Click this [link](#Contents) to go to the top of the page.
 
 **Option B**<br>
 <img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Existing%20Partner%20on%20code.png" alt="PLAUNCH EXISTING PARTNER SEARCH" width="600" height="300"><br>
-* If you have the "Partner" ID of the restaurant (4 to 5 digit number), copy-paste/type the PLAUNCH page URL in this format: https://plaunch.me/partner/34000
+* If you have the "Partner" ID of the restaurant (4 to 5 digit number), copy-paste/type the PLAUNCH page URL in this format: https://plaunch.me/partner/34000<br><br>
+Click this [link](#Contents) to go to the top of the page.
