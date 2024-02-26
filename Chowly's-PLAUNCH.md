@@ -7,7 +7,7 @@
 * [What are Partner Pages](#What-are-Partner-Pages?)
 * [Creating a new Partner Page](#Creating-a-new-Partner-Page)
 * [Finding an existing Partner Page](#Finding-an-existing-Partner-Page)
-1. PARTNER page settings and features
+2. PARTNER page settings and features
 * [Utilities and Statuses](#Utilities-and-Statuses)   
 * [Partner Settings](#Partner-Settings)
 * [POS Settings](#POS-Settings)
@@ -19,6 +19,8 @@
 * [Clone Partner, Recent Delivery, Managers](#Clone-Partner,-Recent-Delivery,-Managers)
 
 ***
+## PLAUNCH Partner page Basics
+This section provides a comprehensive guide to configuring and modifying settings for the partner page. 
 
 ### What is PLAUNCH?
 
@@ -58,3 +60,6 @@ Click this [link](#Contents) to go to the top of the page.
 <img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Existing%20Partner%20on%20code.png" alt="PLAUNCH EXISTING PARTNER SEARCH" width="600" height="300"><br>
 * If you have the "Partner" ID of the restaurant (4 to 5 digit number), copy-paste/type the PLAUNCH page URL in this format: https://plaunch.me/partner/34000<br><br>
 Click this [link](#Contents) to go to the top of the page.
+***
+## PARTNER page settings and features
+### Utilities and Statuses
