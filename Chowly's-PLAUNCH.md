@@ -21,11 +21,11 @@
 
 ***
 ## PLAUNCH Partner page Basics
-This section provides a comprehensive guide to configuring and modifying settings for the partner page. 
+This section provides a comprehensive guide to configure and modify the settings, of a PLAUNCH partner page. 
 
 ### What is PLAUNCH?
 
-Here you will learn about PLAUNCH.
+Here you will get a brief idea of PLAUNCH.
 
 * It is a configuration tool, serving as an ADMIN system assisting in operating our core product, the "Chowly Integration". 
 * It helps facilitate connection between a restaurant’s POS system and all Third-Party Online Ordering platforms. 
