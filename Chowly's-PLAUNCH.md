@@ -63,7 +63,7 @@ Click this [link](#Contents) to go to the top of the page.
 Click this [link](#Contents) to go to the top of the page.
 ***
 ## PARTNER page settings and features
-This section offers an in-depth exploration of the settings and functionalities within the Partner Page, covering a comprehensive range of areas within a Partner Page.
+This section offers an in-depth exploration of the settings and functionalities, within the Partner Page.
 ### Utilities and Statuses
 * The "Utilities" section shows you which features are enabled for the restaurant, consequently, the results are displayed in the form of buttons.<br>
 * The "Status" section displays the Onboarding/Enabled/Disabled mode of the restaurant.<br><br>
