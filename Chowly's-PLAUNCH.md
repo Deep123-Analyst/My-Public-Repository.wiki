@@ -67,4 +67,5 @@ This section offers an in-depth exploration of the settings and functionalities,
 ### Utilities and Statuses
 * The "Utilities" section shows you which features are enabled for the restaurant, consequently, the results are displayed in the form of buttons.<br>
 * The "Status" section displays the Onboarding/Enabled/Disabled mode of the restaurant.<br><br>
-<img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Utilities%20and%20Status%20PLAUNCH.png" alt="Utilities and Status" width="800" height="500"><br>
+<img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Utilities%20and%20Status%20PLAUNCH.png" alt="Utilities and Status" width="800" height="500"><br><br>
+* _**Import Menu**_: The "Import Menu" button imports Menu and Hours information from the restaurant's POS system into PLAUNCH's DEJEUNER tool.
