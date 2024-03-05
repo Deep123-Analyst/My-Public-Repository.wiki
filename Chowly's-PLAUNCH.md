@@ -68,4 +68,6 @@ This section offers an in-depth exploration of the settings and functionalities,
 * The "Utilities" section shows you which features are enabled for the restaurant, consequently, the results are displayed in the form of buttons.<br>
 * The "Status" section displays the Onboarding/Enabled/Disabled mode of the restaurant.<br><br>
 <img src="https://github.com/Deep123-Analyst/My-Public-Repository/blob/main/Utilities%20and%20Status%20PLAUNCH.png" alt="Utilities and Status" width="800" height="500"><br><br>
-* _**Import Menu**_: The "Import Menu" button imports Menu and Hours information from the restaurant's POS system into PLAUNCH's DEJEUNER tool.
+* _**Import Menu**_: The "Import Menu" button imports Menu and Hours information from the restaurant's POS system into PLAUNCH's DEJEUNER tool. It is the DEJEUNER menu and hours information that is published/put on the **Third Party Online Ordering Platforms** (TOOS).
+* _**Import Menu & Auto-Plaunch**_: The "Import Menu & Auto-Plaunch" button imports the Menu and Hours information from the restaurant's POS system into PLAUNCH's DEJEUNER tool, and publishes the same information, onto the Third Party Online Ordering Platforms (TOOS), automatically.
+* _**Check Connection**_: The "Check Connection" button allows you to check the connection status, between a restaurant's POS system and the PLAUCNH system. The two statuses that show are "Success" and "Un-Successfull".
